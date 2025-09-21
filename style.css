@@ -1,0 +1,404 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(#040228 0%, #0075c7 40%);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+#dubaitext {
+  margin-top: 200px;
+}
+
+/* Header */
+header {
+  position: fixed; 
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 25px 100px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+  background: rgba(0, 0, 0, 0.3);
+}
+
+.logo {
+  color: azure;
+  font-size: 2em;
+  cursor: default;
+}
+
+.navbar a {
+  color: azure;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 600;
+  padding: 6px 15px;
+  border-radius: 20px;
+}
+
+.navbar a:hover,
+.navbar a.active {
+  background: rgb(52, 146, 224);
+}
+
+/* Parallax Section */
+.parallax {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.parallax img {
+  position: absolute;
+  width: auto;
+  max-width: 100%;
+  pointer-events: none;
+}
+
+/* Sections */
+section {
+  padding: 80px 100px;
+  color: #fff;
+}
+
+
+/* About Us */
+.about {
+  background: #011f4b;
+  text-align: center;
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 1s ease;
+}
+
+.about h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.about p {
+  font-size: 1.1rem;
+  max-width: 800px;
+  margin: 10px auto;
+}
+.sec{
+    text-align: center;
+    color: #040228;
+}
+.ptag{
+    padding: 20px 30px 0px 30px;
+    align-items: center;
+    color: #002f6c;
+}
+/* Packages */
+.packages {
+  background: #002f6c;
+  text-align: center;
+
+}
+
+.packages h2 {
+  font-size: 2.5rem;
+  margin-bottom: 50px;
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 1s ease;
+}
+.headcard{
+    color: gold;
+}
+.phead{
+    color: #fff;
+    border-color: #040228;
+}
+
+.package-cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.package-cards .card {
+  background: #011f4b;
+  padding: 20px;
+  border-radius: 15px;
+  width: 250px;
+  transition: transform 0.5s, opacity 0.5s;
+  opacity: 0;
+  transform: translateY(50px);
+}
+
+.package-cards .card:hover {
+  transform: translateY(-10px);
+}
+
+/* Gallery */
+.gallery {
+  background: #001f3f;
+  text-align: center;
+}
+
+.gallery h2 {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 1s ease;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  border-radius: 15px;
+  transition: transform 0.3s;
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.05);
+}
+
+/* Contact */
+.contact {
+  background: #001f3f;
+  text-align: center;
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 1s ease;
+}
+
+.contact h2 {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+}
+
+.contact form {
+  max-width: 500px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact input,
+.contact textarea {
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  font-size: 1rem;
+}
+
+.contact button {
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  background: rgb(52, 146, 224);
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact button:hover {
+  background: #0b63b0;
+}@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(#040228 0%, #0075c7 40%);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+#dubaitext {
+  margin-top: 200px;
+}
+
+/* Header */
+header {
+  position: fixed; 
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 25px 100px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+  background: rgba(0, 0, 0, 0.3);
+}
+
+.logo {
+  color: azure;
+  font-size: 2em;
+  cursor: default;
+}
+
+.navbar a {
+  color: azure;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 600;
+  padding: 6px 15px;
+  border-radius: 20px;
+}
+
+.navbar a:hover,
+.navbar a.active {
+  background: rgb(52, 146, 224);
+}
+
+/* Parallax Section */
+.parallax {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.parallax img {
+  position: absolute;
+  width: auto;
+  max-width: 100%;
+  pointer-events: none;
+}
+
+/* Sections */
+section {
+  padding: 80px 100px;
+  color: #fff;
+}
+
+/* About Us */
+.about {
+  background: #011f4b;
+  text-align: center;
+}
+
+/* Packages */
+.packages {
+  background: #002f6c;
+  text-align: center;
+}
+
+.package-cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.package-cards .card {
+  background: #011f4b;
+  padding: 20px;
+  border-radius: 15px;
+  width: 250px;
+  transition: transform 0.5s, opacity 0.5s;
+}
+
+.package-cards .card:hover {
+  transform: translateY(-10px);
+}
+
+/* Gallery */
+.gallery {
+  background: #001f3f;
+  text-align: center;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  border-radius: 15px;
+  transition: transform 0.3s;
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.05);
+}
+
+/* Contact Social Icons */
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.social-icons a img {
+  width: 50px;
+  height: 50px;
+  transition: transform 0.3s;
+}
+
+.social-icons a img:hover {
+  transform: scale(1.2);
+}
+
+/* Privacy Policy Section */
+.privacy {
+  background: #011f4b;
+  text-align: center;
+}
+
+/* Default hidden state for animations */
+.about, .packages h2, .package-cards .card, .gallery h2, .contact, .privacy {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 1s ease;
+}
+
+/* Visible state */
+.visible {
+    opacity: 1 !important;
+    transform: translateY(0) !important;
+}
+
+
+/* Default state for animations */
+.about,
+.packages h2,
+.package-cards .card,
+.gallery h2,
+.contact {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 1s ease;
+}
+
+/* Visible state (after scroll) */
+.visible {
+    opacity: 1 !important;
+    transform: translateY(0) !important;
+}
